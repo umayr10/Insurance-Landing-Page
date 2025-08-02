@@ -1,0 +1,300 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ body{
+    width: 100%;
+}
+.navbar{
+    display: flex;
+    width: 100%;
+    margin: 0.5em 1em;
+    padding: 1em;
+    gap: 40%;
+    justify-content: center;
+    align-items: center;
+    font-family: Karla;
+}
+ul{
+    display: flex;
+    gap: 2em;
+    align-items: center;
+}
+ul li{
+    text-decoration: none;
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    color: hsl(273, 4%, 51%);
+    font-size: 16px;
+}
+
+ul button{
+    padding: 10px;
+    background-color: hsl(0, 0%, 98%);
+    color: black;
+    border: 1px solid black;
+    font-family: Karla;
+    font-weight: 600;
+}
+.navbar ul button a{
+    text-decoration: none;
+    color: black;
+}
+.ham{
+    display: none;
+}
+
+header{
+    background-color: rgb(54, 14, 92);
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.left{
+    color: white;
+    font-family: DB Serif Display;
+    width: 80%;
+    margin: 6rem;
+}
+
+.left h1{
+    font-size: 70px;
+}
+.left p{
+    margin: 1rem 0rem;
+    font-size: 15px;
+    font-family: Karla;
+    line-height: 5vh;
+    width: 100%;
+}
+.left .btn-2{
+    margin: 1rem 0rem;
+    padding: 0.8rem 1.5rem;
+    border: 1px solid hsl(0, 0%, 98%);
+    font-size: 15px;
+    font-weight: 600;
+    font-family: Karla;
+    background-color: rgb(54, 14, 92);
+    color: hsl(0, 0%, 98%);
+}
+
+.right img{
+    margin: 6rem 0rem;
+    width: 80%;
+}
+
+main .diff{
+    margin: 10rem 6rem 5rem 6rem;
+    font-size: 60px;
+    font-family: DB Serif Display;
+    font-weight: 600;
+    color: hsl(256, 26%, 20%);
+}
+.grid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 6rem;
+    gap: 2.5rem;
+}
+.snappy{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.snappy img{
+    width: 30%;
+}
+.snappy h3{
+    font-size: 30px;
+    font-family: DM Serif Display;
+    font-weight: 400;
+}
+.snappy p{
+    color: hsl(273, 4%, 51%);
+    font-family: Karla;
+    font-size: 15px;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+.affordable{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.affordable img{
+    width: 25%;
+}
+.affordable h3{
+    font-size: 30px;
+    font-family: DM Serif Display;
+    font-weight: 400;
+}
+.affordable p{
+    color: hsl(273, 4%, 51%);
+    font-family: Karla;
+    font-size: 15px;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+.people{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.people img{
+    width: 25%;
+}
+.people h3{
+    font-size: 30px;
+    font-family: DM Serif Display;
+    font-weight: 400;
+}
+.people p{
+    color: hsl(273, 4%, 51%);
+    font-family: Karla;
+    font-size: 15px;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+.more{
+    background-image: url(bg-pattern-how-we-work-desktop.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 8rem;
+    background-color: rgb(54, 14, 92);
+    margin: 2rem 6rem;
+}
+
+.more p{
+    font-size: 50px;
+    color: hsl(0, 0%, 98%);
+    font-family: DB Serif Display;
+    padding:3rem 0rem;
+    width: 50%;
+    font-weight: 600;
+}
+.more button{
+    border: 1px solid hsl(0, 0%, 98%);
+    color: hsl(0, 0%, 98%);
+    background-color: rgb(54, 14, 92);
+    padding: 0.8rem 1.5rem;
+}
+.more button a{
+    text-decoration: none;
+    color: hsl(0, 0%, 98%);
+    font-weight: 400;
+}
+footer{
+    background-color: hsl(0, 0%, 98%);
+    margin-top: 6rem;
+    background-image: url(bg-pattern-footer-desktop.svg);
+    background-repeat: no-repeat;
+}
+.foot-top{
+    display: flex;
+    margin: 2rem 6rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.foot-top .socials{
+    display: flex;
+    gap: 2rem;
+    margin: 3rem 0rem;
+}
+hr{
+    color: hsl(256, 26%, 20%);
+    margin: 0rem 6rem;
+}
+.foot-bottom{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin: 2rem 6rem;
+}
+
+.company{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 3rem;
+}
+.company h5{
+    font-family: Karla;
+    font-size: 15px;
+    color: hsl(273, 4%, 51%);
+}
+.company p{
+     font-family: Karla;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.HELP{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 3rem;
+}
+.HELP h5{
+    font-family: Karla;
+    font-size: 15px;
+    color: hsl(273, 4%, 51%);
+}
+.HELP p{
+     font-family: Karla;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 3rem;
+}
+.contact h5{
+    font-family: Karla;
+    font-size: 15px;
+    color: hsl(273, 4%, 51%);
+}
+.contact p{
+     font-family: Karla;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.others{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 3rem;
+}
+.others h5{
+    font-family: Karla;
+    font-size: 15px;
+    color: hsl(273, 4%, 51%);
+}
+.others p{
+     font-family: Karla;
+    font-size: 15px;
+    font-weight: 600;
+}
